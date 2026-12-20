@@ -1,0 +1,12 @@
+{
+  "intro": "Life outside the code: places, people and things I'm into.",
+  "posts": [
+    {
+      "title": "Welcome to my life page",
+      "date": "2026-12-20",
+      "text": "This is a sample post. Open the editor, go to Life, and replace it with your own story, trip or milestone. You can add a cover photo and as many gallery photos as you like.",
+      "cover": "",
+      "gallery": []
+    }
+  ]
+}

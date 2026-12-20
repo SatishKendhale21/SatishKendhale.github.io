@@ -1,0 +1,63 @@
+{
+  "projects": [
+    {
+      "title": "Aras Innovator & SolidWorks integration",
+      "context": "Maxion Wheels · Jan 2024 – present",
+      "image": "",
+      "points": [
+        "Led end-to-end Aras customization: Item Types, forms, workflows, AML queries and C# server methods.",
+        "Configured and supported the XPLM connector so SolidWorks parts, assemblies and drawings check into PLM with the right metadata and BOM structure; worked with designers to fix sync issues.",
+        "Worked on Change Management, Quality Management, Reporting Framework and Technical Documentation."
+      ],
+      "tags": ["Aras", "C#", "AML", "XPLM", "SolidWorks"],
+      "link": ""
+    },
+    {
+      "title": "Aras rollout & sales portal",
+      "context": "DENSO North America · Dec 2024 – Jul 2025",
+      "image": "",
+      "points": [
+        "Configured Aras Innovator from scratch as the central PLM platform for hundreds of users across business units.",
+        "Set up role-based permissions, lifecycles and AS400 connectivity; automation cut manual data entry by about 6 hours a week.",
+        "Built change request tracking, email notifications and reporting."
+      ],
+      "tags": ["Aras", "AS400", "Automation", "Permissions"],
+      "link": ""
+    },
+    {
+      "title": "Smart PLM Platform",
+      "context": "Internal product · SteepGraph",
+      "image": "",
+      "points": [
+        "Built a full-stack PLM application from scratch: UI, backend APIs and database design for parts, BOMs and documents.",
+        "Advanced search, interactive dashboards and multi-format export for non-technical users.",
+        "Role-based permissions; whole stack containerized with Docker Compose."
+      ],
+      "tags": ["React", "FastAPI", "Python", "PostgreSQL", "Docker", "Nginx"],
+      "link": ""
+    },
+    {
+      "title": "Infra-Watch server monitoring",
+      "context": "General Electric · Jul 2023 – Nov 2023",
+      "image": "",
+      "points": [
+        "Real-time dashboard tracking 50+ servers, so the ops team spots issues in under 5 minutes instead of digging through logs.",
+        "Automated alerting before users are affected, cutting mean time to resolution by about 35%."
+      ],
+      "tags": ["Monitoring", "Grafana", "Zabbix", "Alerting"],
+      "link": ""
+    },
+    {
+      "title": "Reusable Aras tools",
+      "context": "SteepGraph · 2023 – present",
+      "image": "",
+      "points": [
+        "Licensing Manager dashboard and QChecker, a rule-based validation tool in Aras Innovator.",
+        "Import/export utilities, image preview features and automation templates used across client projects.",
+        "Tools showcased at the Aras ACE Meet for other teams to reuse."
+      ],
+      "tags": ["Aras", "Tooling", "Validation"],
+      "link": ""
+    }
+  ]
+}

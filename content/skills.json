@@ -1,0 +1,8 @@
+{
+  "groups": [
+    { "title": "PLM & Aras", "items": ["Aras Innovator", "AML", "C# server methods", "JavaScript methods", "Item Types & forms", "Workflows & lifecycles", "Permissions", "Scheduler", "Change management", "Technical Documentation", "Quality management", "Reporting"] },
+    { "title": "CAD & integration", "items": ["SolidWorks", "XPLM connector", "CAD document management", "Oracle ERP", "REST APIs", "Web services", "JSON"] },
+    { "title": "Languages & frameworks", "items": ["C#", "ASP.NET", "JavaScript", "TypeScript", "Python", "SQL", "C / C++", "React", "Angular", "HTML / CSS / XML"] },
+    { "title": "Data, DevOps & tools", "items": ["PostgreSQL", "SQL Server", "Docker", "Azure DevOps", "GitLab CI", "Linux (RHEL 8)", "Windows", "Grafana", "Zabbix", "Jira", "Agile / Scrum"] }
+  ]
+}

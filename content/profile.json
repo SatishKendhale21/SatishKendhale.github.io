@@ -1,0 +1,28 @@
+{
+  "name": "Satish Kendhale",
+  "role": "PLM Developer · .NET Full Stack · Pune, India",
+  "headline": "I build and connect the systems that hold a product's data.",
+  "intro": "3+ years customizing Aras Innovator and integrating it with CAD and ERP for clients like GE, Maxion Wheels and DENSO, from requirement analysis through deployment and production support.",
+  "photo": "",
+  "resume": "",
+  "email": "satishdkendhale@gmail.com",
+  "phone": "+91 95279 96010",
+  "location": "Pune, Maharashtra",
+  "linkedin": "",
+  "github": "",
+  "contact_note": "Open to PLM development, Aras Innovator and .NET full-stack opportunities.",
+  "stats": [
+    { "value": "3+ years", "label": "Aras Innovator & .NET development" },
+    { "value": "~6 hrs/week", "label": "manual data entry removed at DENSO" },
+    { "value": "50+ servers", "label": "monitored live for GE" },
+    { "value": "~35%", "label": "faster incident resolution for GE" }
+  ],
+  "about": "I'm a software engineer at SteepGraph Systems in Pune, where I started as an intern in February 2023 and moved into live Aras Innovator delivery. My work runs across the stack: Item Types, forms, workflows and lifecycles; AML queries and C# server methods; client-side UI; and integrations with SolidWorks through the XPLM connector, Oracle ERP and AS400.\n\nOutside Aras, I build full-stack tools with React, FastAPI, ASP.NET and PostgreSQL, and deploy them with Docker on Windows and Linux. I like working directly with business teams to understand what they need, then debugging problems end to end until the platform is reliable.",
+  "timeline": [
+    { "title": "Software Engineer, Aras Innovator Developer", "detail": "SteepGraph Systems · 2023 – present", "award": false },
+    { "title": "Software Engineer Intern", "detail": "SteepGraph Systems · Feb – Jun 2023", "award": false },
+    { "title": "B.Tech, Computer Science Engineering", "detail": "SGGS Institute of Engineering & Technology, Nanded · 2019 – 2023", "award": false },
+    { "title": "Core Values Award", "detail": "SteepGraph, for commitment, teamwork and quality delivery", "award": true },
+    { "title": "SPOT Award", "detail": "For timely client support and contribution to project success", "award": true }
+  ]
+}
