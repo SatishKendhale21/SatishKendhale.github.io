@@ -1,0 +1,154 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: profile
+    label: "Profile and contact"
+    type: file
+    path: content/profile.json
+    fields:
+      - name: name
+        label: "Your name"
+        type: string
+      - name: role
+        label: "Role line (small red text at the top)"
+        type: string
+      - name: headline
+        label: "Big headline"
+        type: string
+      - name: intro
+        label: "Short intro"
+        type: text
+      - name: photo
+        label: "Profile photo"
+        type: image
+      - name: resume
+        label: "Resume PDF (optional)"
+        type: file
+      - name: email
+        label: "Email"
+        type: string
+      - name: phone
+        label: "Phone"
+        type: string
+      - name: location
+        label: "Location"
+        type: string
+      - name: linkedin
+        label: "LinkedIn URL"
+        type: string
+      - name: github
+        label: "GitHub URL"
+        type: string
+      - name: contact_note
+        label: "Contact section text"
+        type: text
+      - name: stats
+        label: "Key numbers"
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: "Number"
+            type: string
+          - name: label
+            label: "What it means"
+            type: string
+      - name: about
+        label: "About me (leave a blank line for a new paragraph)"
+        type: text
+      - name: timeline
+        label: "Career, education and awards"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: detail
+            label: "Detail"
+            type: string
+          - name: award
+            label: "Is this an award?"
+            type: boolean
+
+  - name: work
+    label: "Projects"
+    type: file
+    path: content/work.json
+    fields:
+      - name: projects
+        label: "Projects"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Project name"
+            type: string
+          - name: context
+            label: "Client and dates"
+            type: string
+          - name: image
+            label: "Screenshot or photo (optional)"
+            type: image
+          - name: points
+            label: "Bullet points"
+            type: string
+            list: true
+          - name: tags
+            label: "Tags"
+            type: string
+            list: true
+          - name: link
+            label: "Link (optional)"
+            type: string
+
+  - name: skills
+    label: "Skills"
+    type: file
+    path: content/skills.json
+    fields:
+      - name: groups
+        label: "Skill groups"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Group name"
+            type: string
+          - name: items
+            label: "Skills"
+            type: string
+            list: true
+
+  - name: life
+    label: "Life"
+    type: file
+    path: content/life.json
+    fields:
+      - name: intro
+        label: "Life section intro"
+        type: text
+      - name: posts
+        label: "Posts (newest date shows first)"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: date
+            label: "Date"
+            type: date
+          - name: text
+            label: "Story (leave a blank line for a new paragraph)"
+            type: text
+          - name: cover
+            label: "Cover photo"
+            type: image
+          - name: gallery
+            label: "More photos"
+            type: image
+            options:
+              multiple: true
